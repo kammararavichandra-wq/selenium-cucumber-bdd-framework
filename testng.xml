@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- data-provider-thread-count controls how many scenarios run in parallel -->
+<suite name="Cucumber BDD Suite" data-provider-thread-count="2">
+    <test name="SauceDemo Regression">
+        <classes>
+            <class name="com.qa.runners.TestRunner"/>
+        </classes>
+    </test>
+</suite>
